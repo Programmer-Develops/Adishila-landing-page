@@ -1,655 +1,643 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, viewport-fit=cover"
+  />
 
-    <title>AdiShila | Authentic Karelian Shungite</title>
+  <title>AdiShila | Authentic Karelian Shungite</title>
 
-    <meta
-        name="description"
-        content="Premium Shungite products for EMF protection, Vastu harmonization, and Ayurvedic wellness."
-    />
+  <meta
+    name="description"
+    content="Premium Shungite products for EMF protection, Vastu harmonization, and Ayurvedic wellness."
+  />
 
-    <!-- Tailwind -->
-    <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="theme-color" content="#050505" />
 
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        brand: {
-                            black: "#050505",
-                            dark: "#121212",
-                            gold: "#D4AF37",
-                            light: "#F8F9FA",
-                        },
-                    },
-                    fontFamily: {
-                        sans: ["Inter", "system-ui", "sans-serif"],
-                        serif: ["Playfair Display", "Georgia", "serif"],
-                    },
-                },
-            },
-        };
-    </script>
+  <!-- PRECONNECT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  />
 
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600&display=swap"
-        rel="stylesheet"
-    />
+  <!-- PRELOAD FONTS -->
+  <link
+    rel="preload"
+    href="https://fonts.gstatic.com/s/inter/v18/UcCO3FwrK3iLTcviYwY.woff2"
+    as="font"
+    type="font/woff2"
+    crossorigin
+  />
 
-    <style>
-        body {
-            font-family: "Inter", sans-serif;
-            background-color: #050505;
-            color: #f8f9fa;
-        }
+  <!-- GOOGLE FONTS -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
 
-        h1,
-        h2,
-        h3,
-        .font-serif {
-            font-family: "Playfair Display", serif;
-        }
+  <!-- SEO -->
+  <meta property="og:title" content="AdiShila" />
+  <meta
+    property="og:description"
+    content="Ancient Karelian Shungite for modern wellness."
+  />
 
-        .text-gradient {
-            background: linear-gradient(to right, #d4af37, #f3e5ab);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-    </style>
+  <meta property="og:type" content="website" />
+
+  <!-- STRUCTURED DATA -->
+  <script type="application/ld+json">
+    {
+      "@context":"https://schema.org",
+      "@type":"Organization",
+      "name":"AdiShila",
+      "url":"https://adishila.in"
+    }
+  </script>
+
+    <!-- STYLESHEET -->
+  <link rel="stylesheet" href="style.css" />
 </head>
 
-<body
-    class="antialiased selection:bg-brand-gold selection:text-black flex flex-col min-h-screen overflow-x-hidden"
->
-    <!-- HEADER -->
-    <header
-        class="fixed w-full top-0 z-50 bg-brand-black/80 backdrop-blur-md border-b border-white/10"
-    >
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="h-20 flex items-center justify-between">
-                <!-- Logo -->
-                <span
-                    class="font-serif text-2xl font-semibold tracking-wider text-white"
-                >
-                    AdiShila
-                </span>
+<body>
 
-                <!-- Desktop Nav -->
-                <nav
-                    class="hidden md:flex gap-8 text-sm font-medium text-zinc-300"
-                >
-                    <a
-                        href="#features"
-                        class="hover:text-brand-gold transition-colors"
-                    >
-                        Benefits
-                    </a>
+  <!-- SKIP LINK -->
+  <a href="#main-content" class="skip-link">
+    Skip to content
+  </a>
 
-                    <a
-                        href="#products"
-                        class="hover:text-brand-gold transition-colors"
-                    >
-                        Products
-                    </a>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container">
+      <div class="header-inner">
 
-                    <a
-                        href="#trust"
-                        class="hover:text-brand-gold transition-colors"
-                    >
-                        Authenticity
-                    </a>
-                </nav>
+        <a
+          href="/"
+          class="serif"
+          style="font-size:1.7rem;font-weight:700;"
+          aria-label="AdiShila home"
+        >
+          AdiShila
+        </a>
 
-                <!-- Desktop CTA -->
-                <a
-                    href="#enquiry"
-                    class="hidden sm:inline-flex bg-brand-gold text-black px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-yellow-500 transition-colors"
-                >
-                    Wholesale Inquiry
-                </a>
+        <nav class="nav" aria-label="Main navigation">
+          <a href="#features">Benefits</a>
+          <a href="#products">Products</a>
+          <a href="#trust">Authenticity</a>
+        </nav>
 
-                <!-- Mobile Menu Button -->
-                <button id="menuBtn" class="md:hidden text-white text-2xl">
-                    ☰
-                </button>
-            </div>
+        <a
+          href="#enquiry"
+          class="btn btn-primary desktop-cta"
+        >
+          Wholesale Inquiry
+        </a>
 
-            <!-- Mobile Menu -->
-            <div
-                id="mobileMenu"
-                class="hidden md:hidden pb-5 flex flex-col gap-4 text-zinc-300"
-            >
-                <a href="#features">Benefits</a>
-                <a href="#products">Products</a>
-                <a href="#trust">Authenticity</a>
+        <button
+          class="mobile-toggle"
+          id="menuBtn"
+          aria-label="Open mobile menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          ☰
+        </button>
 
-                <a
-                    href="#enquiry"
-                    class="bg-brand-gold text-black px-5 py-4 rounded-full text-center font-semibold"
-                >
-                    Wholesale Inquiry
-                </a>
-            </div>
-        </div>
-    </header>
+      </div>
+
+      <div
+        class="mobile-menu"
+        id="mobileMenu"
+      >
+        <a href="#features">Benefits</a>
+        <a href="#products">Products</a>
+        <a href="#trust">Authenticity</a>
+
+        <a
+          href="#enquiry"
+          class="btn btn-primary"
+        >
+          Wholesale Inquiry
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
 
     <!-- HERO -->
-    <section
-        class="relative pt-28 pb-16 sm:pb-20 md:pt-48 md:pb-32 overflow-hidden flex-1 flex flex-col justify-center"
-    >
-        <!-- Glow -->
-        <div
-            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] h-[300px] sm:w-[500px] sm:h-[500px] md:w-[600px] md:h-[600px] bg-brand-gold/10 rounded-full blur-[120px] -z-10 pointer-events-none"
-        ></div>
+    <section class="hero">
+      <div class="container" style="text-align:center;">
 
-        <div
-            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center"
-        >
-            <div
-                class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-brand-gold/30 bg-brand-gold/5 text-brand-gold text-xs font-semibold uppercase tracking-widest mb-6"
-            >
-                <span
-                    class="w-2 h-2 rounded-full bg-brand-gold animate-pulse"
-                ></span>
-
-                2-Billion-Year-Old Karelian Stone
-            </div>
-
-            <h1
-                class="text-4xl sm:text-5xl md:text-7xl font-semibold leading-tight mb-6"
-            >
-                Modern Protection Through
-                <br class="hidden md:block" />
-
-                <span class="text-gradient">
-                    Ancient Earth Wisdom
-                </span>
-            </h1>
-
-            <p
-                class="mt-4 text-base sm:text-lg md:text-xl text-zinc-400 max-w-2xl mx-auto leading-relaxed mb-10"
-            >
-                Shield your energy from 5G & EMF radiation,
-                harmonize your Vastu, and purify your water
-                with authentic Russian Shungite.
-            </p>
-
-            <div
-                class="flex flex-col sm:flex-row gap-4 justify-center items-center"
-            >
-                <a
-                    href="#products"
-                    class="w-full sm:w-auto bg-brand-gold text-black px-8 py-4 rounded-full font-semibold hover:bg-yellow-500 transition-colors text-center shadow-lg"
-                >
-                    Explore the Catalog
-                </a>
-
-                <a
-                    href="#trust"
-                    class="w-full sm:w-auto px-8 py-4 rounded-full font-medium text-white border border-white/20 hover:bg-white/5 transition-colors text-center"
-                >
-                    Verify Authenticity
-                </a>
-            </div>
+        <div class="badge">
+          <span class="dot"></span>
+          2-Billion-Year-Old Karelian Stone
         </div>
+
+        <h1>
+          Modern Protection Through
+          <br />
+          <span class="gradient">
+            Ancient Earth Wisdom
+          </span>
+        </h1>
+
+        <p>
+          Shield your energy from 5G & EMF radiation,
+          harmonize your Vastu, and purify your water
+          with authentic Russian Shungite.
+        </p>
+
+        <div class="hero-actions">
+          <a
+            href="#products"
+            class="btn btn-primary"
+          >
+            Explore the Catalog
+          </a>
+
+          <a
+            href="#trust"
+            class="btn btn-secondary"
+          >
+            Verify Authenticity
+          </a>
+        </div>
+      </div>
     </section>
 
     <!-- FEATURES -->
-    <section
-        id="features"
-        class="py-16 md:py-24 bg-brand-dark border-y border-white/5"
-    >
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-12 md:mb-16">
-                <h2
-                    class="text-3xl md:text-4xl font-semibold mb-4"
-                >
-                    The Power of Authentic Shungite
-                </h2>
+    <section id="features">
+      <div class="container">
 
-                <p class="text-zinc-400">
-                    Nature's ultimate shield.
-                </p>
-            </div>
+        <div style="text-align:center;">
+          <h2>The Power of Authentic Shungite</h2>
 
-            <div
-                class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8"
-            >
-                <!-- CARD -->
-                <div
-                    class="p-6 md:p-8 rounded-3xl bg-brand-black border border-white/10 hover:border-brand-gold/30 transition-colors"
-                >
-                    <div
-                        class="w-12 h-12 rounded-xl bg-brand-gold/10 flex items-center justify-center mb-6"
-                    >
-                        📱
-                    </div>
-
-                    <h3 class="text-xl font-semibold mb-3">
-                        EMF & 5G Shielding
-                    </h3>
-
-                    <p
-                        class="text-zinc-400 text-sm leading-relaxed"
-                    >
-                        Naturally absorbs electromagnetic
-                        frequencies from modern devices.
-                    </p>
-                </div>
-
-                <div
-                    class="p-6 md:p-8 rounded-3xl bg-brand-black border border-white/10 hover:border-brand-gold/30 transition-colors"
-                >
-                    <div
-                        class="w-12 h-12 rounded-xl bg-brand-gold/10 flex items-center justify-center mb-6"
-                    >
-                        🏠
-                    </div>
-
-                    <h3 class="text-xl font-semibold mb-3">
-                        Vastu Harmonization
-                    </h3>
-
-                    <p
-                        class="text-zinc-400 text-sm leading-relaxed"
-                    >
-                        Clears stagnant energy and stabilizes
-                        spatial balance.
-                    </p>
-                </div>
-
-                <div
-                    class="p-6 md:p-8 rounded-3xl bg-brand-black border border-white/10 hover:border-brand-gold/30 transition-colors"
-                >
-                    <div
-                        class="w-12 h-12 rounded-xl bg-brand-gold/10 flex items-center justify-center mb-6"
-                    >
-                        💧
-                    </div>
-
-                    <h3 class="text-xl font-semibold mb-3">
-                        Jal Shuddhi
-                    </h3>
-
-                    <p
-                        class="text-zinc-400 text-sm leading-relaxed"
-                    >
-                        Naturally filters water and infuses
-                        trace minerals.
-                    </p>
-                </div>
-            </div>
+          <p
+            class="muted"
+            style="margin-top:1rem;"
+          >
+            Nature's ultimate shield.
+          </p>
         </div>
+
+        <div class="grid-3">
+
+          <article class="card feature">
+            <div class="feature-icon">📱</div>
+
+            <h3 style="font-size:1.35rem;">
+              EMF & 5G Shielding
+            </h3>
+
+            <p
+              class="muted"
+              style="margin-top:1rem;line-height:1.7;"
+            >
+              Naturally absorbs electromagnetic
+              frequencies from modern devices.
+            </p>
+          </article>
+
+          <article class="card feature">
+            <div class="feature-icon">🏠</div>
+
+            <h3 style="font-size:1.35rem;">
+              Vastu Harmonization
+            </h3>
+
+            <p
+              class="muted"
+              style="margin-top:1rem;line-height:1.7;"
+            >
+              Clears stagnant energy and stabilizes
+              spatial balance.
+            </p>
+          </article>
+
+          <article class="card feature">
+            <div class="feature-icon">💧</div>
+
+            <h3 style="font-size:1.35rem;">
+              Jal Shuddhi
+            </h3>
+
+            <p
+              class="muted"
+              style="margin-top:1rem;line-height:1.7;"
+            >
+              Naturally filters water and infuses
+              trace minerals.
+            </p>
+          </article>
+
+        </div>
+      </div>
     </section>
 
     <!-- PRODUCTS -->
-    <section id="products" class="py-16 md:py-24">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-12 md:mb-16">
-                <h2
-                    class="text-3xl md:text-4xl font-semibold mb-4"
-                >
-                    B2B Wholesale Catalog
-                </h2>
+    <section id="products">
+      <div class="container">
 
-                <p class="text-zinc-400">
-                    Premium wellness products.
-                </p>
-            </div>
+        <div style="text-align:center;">
+          <h2>B2B Wholesale Catalog</h2>
 
-            <div
-                class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8"
-            >
-                <!-- PRODUCT CARD -->
-                <div
-                    class="bg-brand-dark rounded-3xl border border-white/10 overflow-hidden flex flex-col"
-                >
-                    <div
-                        class="h-56 bg-zinc-900 flex items-center justify-center p-4 relative"
-                    >
-                        <img
-                            src="https://adishila.in/img/kavach-om.jpeg"
-                            alt="Kavach Shield OM"
-                            class="w-full h-full object-cover rounded-xl"
-                        />
-                    </div>
-
-                    <div class="p-6 md:p-8 flex-1 flex flex-col">
-                        <h3 class="text-xl font-bold mb-1">
-                            Kavach Shield OM
-                        </h3>
-
-                        <p class="text-sm text-zinc-400 mb-6">
-                            Polished Shungite Phone Plate
-                        </p>
-
-                        <div
-                            class="flex items-end justify-between mb-6"
-                        >
-                            <div>
-                                <p
-                                    class="text-xs text-zinc-500 uppercase"
-                                >
-                                    Wholesale
-                                </p>
-
-                                <p
-                                    class="text-3xl font-serif font-bold text-white"
-                                >
-                                    ₹800
-                                </p>
-                            </div>
-
-                            <div class="text-right">
-                                <p
-                                    class="text-xs text-zinc-500 uppercase"
-                                >
-                                    MRP
-                                </p>
-
-                                <p
-                                    class="text-lg text-zinc-400 line-through"
-                                >
-                                    ₹1,499
-                                </p>
-                            </div>
-                        </div>
-
-                        <a
-                            href="#enquiry"
-                            class="w-full block text-center bg-white text-black py-4 rounded-xl font-semibold hover:bg-zinc-200 transition-colors"
-                        >
-                            Request Catalog
-                        </a>
-                    </div>
-                </div>
-
-                <!-- PRODUCT 2 -->
-                <div
-                    class="bg-brand-dark rounded-3xl border border-brand-gold/40 overflow-hidden flex flex-col"
-                >
-                    <div
-                        class="h-56 bg-zinc-900 flex items-center justify-center p-4 relative"
-                    >
-                        <img
-                            src="https://adishila.in/img/vastu-pyramid.jpeg"
-                            alt="Vastu Dosh Pyramid"
-                            class="w-full h-full object-cover rounded-xl"
-                        />
-                    </div>
-
-                    <div class="p-6 md:p-8 flex-1 flex flex-col">
-                        <h3 class="text-xl font-bold mb-1">
-                            Vastu Dosh Pyramid
-                        </h3>
-
-                        <p class="text-sm text-zinc-400 mb-6">
-                            Copper Energy Pyramid
-                        </p>
-
-                        <div
-                            class="flex items-end justify-between mb-6"
-                        >
-                            <div>
-                                <p
-                                    class="text-xs text-zinc-500 uppercase"
-                                >
-                                    Wholesale
-                                </p>
-
-                                <p
-                                    class="text-3xl font-serif font-bold text-brand-gold"
-                                >
-                                    ₹1,100
-                                </p>
-                            </div>
-
-                            <div class="text-right">
-                                <p
-                                    class="text-xs text-zinc-500 uppercase"
-                                >
-                                    MRP
-                                </p>
-
-                                <p
-                                    class="text-lg text-zinc-400 line-through"
-                                >
-                                    ₹2,199
-                                </p>
-                            </div>
-                        </div>
-
-                        <a
-                            href="#enquiry"
-                            class="w-full block text-center bg-brand-gold text-black py-4 rounded-xl font-semibold hover:bg-yellow-500 transition-colors"
-                        >
-                            Request Catalog
-                        </a>
-                    </div>
-                </div>
-
-                <!-- PRODUCT 3 -->
-                <div
-                    class="bg-brand-dark rounded-3xl border border-white/10 overflow-hidden flex flex-col md:col-span-2 lg:col-span-1"
-                >
-                    <div
-                        class="h-56 bg-zinc-900 flex items-center justify-center p-4 relative"
-                    >
-                        <img
-                            src="https://adishila.in/img/amrit-jal.jpeg"
-                            alt="Amrit Jal Shuddhi"
-                            class="w-full h-full object-cover rounded-xl"
-                        />
-                    </div>
-
-                    <div class="p-6 md:p-8 flex-1 flex flex-col">
-                        <h3 class="text-xl font-bold mb-1">
-                            Amrit Jal Shuddhi
-                        </h3>
-
-                        <p class="text-sm text-zinc-400 mb-6">
-                            Water Purification Set
-                        </p>
-
-                        <div
-                            class="flex items-end justify-between mb-6"
-                        >
-                            <div>
-                                <p
-                                    class="text-xs text-zinc-500 uppercase"
-                                >
-                                    Wholesale
-                                </p>
-
-                                <p
-                                    class="text-3xl font-serif font-bold text-white"
-                                >
-                                    ₹950
-                                </p>
-                            </div>
-
-                            <div class="text-right">
-                                <p
-                                    class="text-xs text-zinc-500 uppercase"
-                                >
-                                    MRP
-                                </p>
-
-                                <p
-                                    class="text-lg text-zinc-400 line-through"
-                                >
-                                    ₹1,999
-                                </p>
-                            </div>
-                        </div>
-
-                        <a
-                            href="#enquiry"
-                            class="w-full block text-center bg-white text-black py-4 rounded-xl font-semibold hover:bg-zinc-200 transition-colors"
-                        >
-                            Request Catalog
-                        </a>
-                    </div>
-                </div>
-            </div>
+          <p
+            class="muted"
+            style="margin-top:1rem;"
+          >
+            Premium wellness products.
+          </p>
         </div>
+
+        <div class="products">
+
+          <!-- PRODUCT 1 -->
+          <article class="card">
+
+            <div class="product-image">
+
+              <picture>
+                <source
+                  srcset="https://adishila.in/img/kavach-om.webp"
+                  type="image/webp"
+                />
+
+                <img
+                  src="https://adishila.in/img/kavach-om.jpeg"
+                  alt="Kavach Shield OM"
+                  width="600"
+                  height="600"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+
+            </div>
+
+            <div class="product-content">
+
+              <h3 style="font-size:1.4rem;">
+                Kavach Shield OM
+              </h3>
+
+              <p
+                class="muted"
+                style="margin-top:.5rem;"
+              >
+                Polished Shungite Phone Plate
+              </p>
+
+              <div class="product-price">
+                <div>
+                  <p class="muted" style="font-size:.8rem;">
+                    Wholesale
+                  </p>
+
+                  <h4
+                    class="serif"
+                    style="font-size:2rem;"
+                  >
+                    ₹800
+                  </h4>
+                </div>
+
+                <div style="text-align:right;">
+                  <p class="muted" style="font-size:.8rem;">
+                    MRP
+                  </p>
+
+                  <p style="text-decoration:line-through;">
+                    ₹1,499
+                  </p>
+                </div>
+              </div>
+
+              <a
+                href="#enquiry"
+                class="btn btn-primary"
+                style="width:100%;"
+              >
+                Request Catalog
+              </a>
+
+            </div>
+          </article>
+
+          <!-- PRODUCT 2 -->
+          <article class="card">
+
+            <div class="product-image">
+
+              <picture>
+                <source
+                  srcset="https://adishila.in/img/vastu-pyramid.webp"
+                  type="image/webp"
+                />
+
+                <img
+                  src="https://adishila.in/img/vastu-pyramid.jpeg"
+                  alt="Vastu Dosh Pyramid"
+                  width="600"
+                  height="600"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+
+            </div>
+
+            <div class="product-content">
+
+              <h3 style="font-size:1.4rem;">
+                Vastu Dosh Pyramid
+              </h3>
+
+              <p
+                class="muted"
+                style="margin-top:.5rem;"
+              >
+                Copper Energy Pyramid
+              </p>
+
+              <div class="product-price">
+                <div>
+                  <p class="muted" style="font-size:.8rem;">
+                    Wholesale
+                  </p>
+
+                  <h4
+                    class="serif gold"
+                    style="font-size:2rem;"
+                  >
+                    ₹1,100
+                  </h4>
+                </div>
+
+                <div style="text-align:right;">
+                  <p class="muted" style="font-size:.8rem;">
+                    MRP
+                  </p>
+
+                  <p style="text-decoration:line-through;">
+                    ₹2,199
+                  </p>
+                </div>
+              </div>
+
+              <a
+                href="#enquiry"
+                class="btn btn-primary"
+                style="width:100%;"
+              >
+                Request Catalog
+              </a>
+
+            </div>
+          </article>
+
+          <!-- PRODUCT 3 -->
+          <article class="card">
+
+            <div class="product-image">
+
+              <picture>
+                <source
+                  srcset="https://adishila.in/img/amrit-jal.webp"
+                  type="image/webp"
+                />
+
+                <img
+                  src="https://adishila.in/img/amrit-jal.jpeg"
+                  alt="Amrit Jal Shuddhi"
+                  width="600"
+                  height="600"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+
+            </div>
+
+            <div class="product-content">
+
+              <h3 style="font-size:1.4rem;">
+                Amrit Jal Shuddhi
+              </h3>
+
+              <p
+                class="muted"
+                style="margin-top:.5rem;"
+              >
+                Water Purification Set
+              </p>
+
+              <div class="product-price">
+                <div>
+                  <p class="muted" style="font-size:.8rem;">
+                    Wholesale
+                  </p>
+
+                  <h4
+                    class="serif"
+                    style="font-size:2rem;"
+                  >
+                    ₹950
+                  </h4>
+                </div>
+
+                <div style="text-align:right;">
+                  <p class="muted" style="font-size:.8rem;">
+                    MRP
+                  </p>
+
+                  <p style="text-decoration:line-through;">
+                    ₹1,999
+                  </p>
+                </div>
+              </div>
+
+              <a
+                href="#enquiry"
+                class="btn btn-primary"
+                style="width:100%;"
+              >
+                Request Catalog
+              </a>
+
+            </div>
+          </article>
+
+        </div>
+      </div>
     </section>
 
     <!-- TRUST -->
-    <section
-        id="trust"
-        class="py-16 md:py-24 bg-zinc-950 border-t border-white/5"
-    >
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div
-                class="grid grid-cols-1 lg:grid-cols-2 gap-10 md:gap-16 items-center"
+    <section id="trust">
+      <div class="container">
+
+        <div class="trust-grid">
+
+          <div>
+            <h2>
+              Certified Authenticity
+            </h2>
+
+            <p
+              class="muted"
+              style="margin-top:1.5rem;line-height:1.8;"
             >
-                <div>
-                    <h2
-                        class="text-3xl md:text-4xl font-semibold mb-6"
-                    >
-                        Certified Authenticity
-                    </h2>
+              Directly sourced from Karelia, Russia —
+              the only place on Earth where
+              Fullerene-rich Shungite naturally occurs.
+            </p>
+          </div>
 
-                    <p
-                        class="text-zinc-400 text-base md:text-lg leading-relaxed"
-                    >
-                        Directly sourced from Karelia, Russia —
-                        the only place on Earth where
-                        Fullerene-rich Shungite naturally
-                        occurs.
-                    </p>
-                </div>
+          <aside class="card testimonial">
 
-                <div
-                    class="bg-brand-dark p-6 md:p-8 rounded-3xl border border-white/10"
-                >
-                    <p
-                        class="text-zinc-300 italic leading-relaxed"
-                    >
-                        "We sold out our first wholesale order
-                        within two weeks. Customers loved the
-                        packaging and authenticity."
-                    </p>
+            <p
+              class="muted"
+              style="line-height:1.8;font-style:italic;"
+            >
+              "We sold out our first wholesale order
+              within two weeks. Customers loved the
+              packaging and authenticity."
+            </p>
 
-                    <div class="mt-6">
-                        <h5 class="font-bold text-white">
-                            Ananya V.
-                        </h5>
+            <div style="margin-top:1.5rem;">
+              <strong>Ananya V.</strong>
 
-                        <p
-                            class="text-xs text-brand-gold"
-                        >
-                            Founder, Prana Wellness
-                        </p>
-                    </div>
-                </div>
+              <p
+                class="gold"
+                style="margin-top:.25rem;font-size:.85rem;"
+              >
+                Founder, Prana Wellness
+              </p>
             </div>
+
+          </aside>
+
         </div>
+      </div>
     </section>
 
-    <!-- ENQUIRY -->
-    <section
-        id="enquiry"
-        class="py-16 md:py-24 relative overflow-hidden"
-    >
-        <div class="absolute inset-0 bg-brand-gold/5"></div>
+    <!-- FORM -->
+    <section id="enquiry">
+      <div class="container">
 
-        <div
-            class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10"
-        >
-            <div
-                class="bg-brand-black p-6 md:p-12 rounded-[2rem] border border-brand-gold/20 shadow-2xl text-center"
-            >
-                <h2 class="text-3xl font-semibold mb-3">
-                    Partner With Us
-                </h2>
+        <div class="card form-box">
 
-                <p class="text-zinc-400 mb-8 text-sm">
-                    Receive our wholesale pricing deck.
-                </p>
+          <h2>
+            Partner With Us
+          </h2>
 
-                <form
-                    class="space-y-4 text-left"
-                    onsubmit="event.preventDefault(); alert('Lead captured!');"
-                >
-                    <div
-                        class="grid grid-cols-1 sm:grid-cols-2 gap-4"
-                    >
-                        <div>
-                            <label
-                                class="block text-xs font-medium text-zinc-400 mb-1"
-                            >
-                                Business Name
-                            </label>
+          <p
+            class="muted"
+            style="margin-top:1rem;"
+          >
+            Receive our wholesale pricing deck.
+          </p>
 
-                            <input
-                                type="text"
-                                required
-                                class="w-full bg-zinc-900 border border-white/10 rounded-xl px-4 py-4 text-white focus:outline-none focus:border-brand-gold"
-                            />
-                        </div>
+          <form>
 
-                        <div>
-                            <label
-                                class="block text-xs font-medium text-zinc-400 mb-1"
-                            >
-                                Email Address
-                            </label>
+            <div class="form-grid">
 
-                            <input
-                                type="email"
-                                required
-                                class="w-full bg-zinc-900 border border-white/10 rounded-xl px-4 py-4 text-white focus:outline-none focus:border-brand-gold"
-                            />
-                        </div>
-                    </div>
+              <div>
+                <label for="businessName">
+                  Business Name
+                </label>
 
-                    <button
-                        type="submit"
-                        class="w-full mt-4 bg-brand-gold text-black py-4 rounded-xl font-bold hover:bg-yellow-500 transition-colors"
-                    >
-                        Request Wholesale Deck
-                    </button>
-                </form>
+                <input
+                  id="businessName"
+                  type="text"
+                  autocomplete="organization"
+                  required
+                />
+              </div>
+
+              <div>
+                <label for="emailAddress">
+                  Email Address
+                </label>
+
+                <input
+                  id="emailAddress"
+                  type="email"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+
             </div>
+
+            <button
+              type="submit"
+              class="btn btn-primary"
+              style="width:100%;margin-top:1rem;"
+            >
+              Request Wholesale Deck
+            </button>
+
+          </form>
+
         </div>
+      </div>
     </section>
 
-    <!-- FOOTER -->
-    <footer
-        class="border-t border-white/5 py-10 bg-black text-center text-sm text-zinc-500"
-    >
-        <div
-            class="flex items-center justify-center gap-2 mb-4 opacity-50"
-        >
-            <span class="font-serif font-semibold text-white">
-                AdiShila
-            </span>
-        </div>
+  </main>
 
-        <p>
-            Sacred Shungite Artifacts · Karelia, Russia · ©
-            2026 AdiShila
-        </p>
+  <!-- FOOTER -->
+  <footer>
 
-        <p class="mt-2 text-xs">
-            info@adishila.in
-        </p>
-    </footer>
+    <div class="container">
 
-    <!-- MOBILE MENU SCRIPT -->
-    <script>
-        const menuBtn = document.getElementById("menuBtn");
-        const mobileMenu = document.getElementById("mobileMenu");
+      <div
+        class="serif"
+        style="font-size:1.4rem;margin-bottom:1rem;"
+      >
+        AdiShila
+      </div>
 
-        menuBtn.addEventListener("click", () => {
-            mobileMenu.classList.toggle("hidden");
-        });
-    </script>
+      <p>
+        Sacred Shungite Artifacts · Karelia, Russia
+      </p>
+
+      <p style="margin-top:.75rem;">
+        info@adishila.in
+      </p>
+
+    </div>
+  </footer>
+
+  <!-- MINIMAL JS -->
+  <script defer>
+
+    const menuBtn =
+      document.getElementById("menuBtn");
+
+    const mobileMenu =
+      document.getElementById("mobileMenu");
+
+    menuBtn.addEventListener("click", () => {
+
+      const expanded =
+        menuBtn.getAttribute("aria-expanded") === "true";
+
+      menuBtn.setAttribute(
+        "aria-expanded",
+        !expanded
+      );
+
+      mobileMenu.style.display =
+        mobileMenu.style.display === "flex"
+          ? "none"
+          : "flex";
+    });
+
+  </script>
+
 </body>
 </html>
